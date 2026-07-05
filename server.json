@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.scoutingapi/hotel-and-accommodation-mcp",
+  "title": "ScoutingAPI — Hotel & Accommodation MCP for AI Agents",
+  "description": "Search, availability, pricing, cross-OTA price comparison and reviews across Airbnb, Booking.com, Vrbo and Google Hotels — one hosted MCP server, OAuth 2.1 + PKCE, no key pasted into the agent.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/scoutingapi/hotel-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://scoutingapi.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.scoutingapi.com/mcp"
+    }
+  ]
+}
