@@ -2,6 +2,8 @@
 
 # StayingAPI — Hotel & Accommodation MCP
 
+StayingAPI is a hotel and vacation rental data API for apps and AI agents.
+
 A native **Model Context Protocol** server so an AI agent can query accommodation data across **Airbnb, Booking.com, Vrbo and Google Hotels** as first-class tools — one unified schema, no API key pasted into the agent.
 
 - **Server URL:** `https://mcp.stayingapi.com/mcp` (Streamable HTTP transport)
@@ -14,12 +16,12 @@ A native **Model Context Protocol** server so an AI agent can query accommodatio
 
 1. Open connector settings and **add a custom connector** (MCP server).
 2. Use the URL `https://mcp.stayingapi.com/mcp`.
-3. Complete the **OAuth** prompt in the browser popup — this links the connector to your StayingAPI account. (First-time users: create an account and verify email; a sandbox account works for evaluation.)
+3. Complete the **OAuth** prompt in the browser popup — this links the connector to your StayingAPI account. (First-time users: create an account and verify your email; the free signup credits cover evaluation.)
 4. The tools below become available to the agent.
 
 ### Cursor / other MCP clients
 
-Add `https://mcp.stayingapi.com/mcp` as a Streamable-HTTP MCP server. Clients that support OAuth Dynamic Client Registration authenticate automatically; others can present a `stay_live_` bearer key.
+Add `https://mcp.stayingapi.com/mcp` as a Streamable-HTTP MCP server. Authentication is **OAuth 2.1 + PKCE** with Dynamic Client Registration: the client opens a browser sign-in once. The MCP server does not accept API keys; `stay_live_` / `stay_test_` keys are for the REST API.
 
 ## The seven read-only tools
 
@@ -28,7 +30,7 @@ Add `https://mcp.stayingapi.com/mcp` as a Streamable-HTTP MCP server. Clients th
 - `get_listing` — full detail for one listing (amenities, photos, host, ratings).
 - `get_price` — a real price quote for one listing for specific dates and occupancy.
 - `compare_prices` — compare one property across OTAs with a computed min and median.
-- `get_reviews` — normalized, paginated reviews for one listing on one platform.
+- `get_reviews` — normalized reviews for one listing on one platform (one page).
 - `get_job` — poll status and fetch the result of an async scrape job (costs 0).
 
 All tools are read-only and draw from the same single credit balance as your REST keys. Full guide: [https://stayingapi.com/docs/mcp](https://stayingapi.com/docs/mcp).
