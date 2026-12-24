@@ -12,16 +12,22 @@ A native **Model Context Protocol** server so an AI agent can query accommodatio
 
 ## Connect
 
-### Claude (Desktop / Code / claude.ai)
+### Claude (claude.ai or Claude Desktop)
 
 1. Open connector settings and **add a custom connector** (MCP server).
 2. Use the URL `https://mcp.stayingapi.com/mcp`.
 3. Complete the **OAuth** prompt in the browser popup — this links the connector to your StayingAPI account. (First-time users: create an account and verify your email; the free signup credits cover evaluation.)
 4. The tools below become available to the agent.
 
+### Claude Code
+
+`claude mcp add --transport http stayingapi https://mcp.stayingapi.com/mcp`, then `/mcp` to sign in.
+
 ### Cursor / other MCP clients
 
-Add `https://mcp.stayingapi.com/mcp` as a Streamable-HTTP MCP server. Authentication is **OAuth 2.1 + PKCE** with Dynamic Client Registration: the client opens a browser sign-in once. The MCP server does not accept API keys; `stay_live_` / `stay_test_` keys are for the REST API.
+Cursor: `~/.cursor/mcp.json` with `{"mcpServers":{"stayingapi":{"url":"https://mcp.stayingapi.com/mcp"}}}`.
+
+Other clients: add `https://mcp.stayingapi.com/mcp` as a Streamable-HTTP MCP server. Authentication is **OAuth 2.1 + PKCE** with Dynamic Client Registration: the client opens a browser sign-in once. The MCP server does not accept API keys; `stay_live_` / `stay_test_` keys are for the REST API.
 
 ## The seven read-only tools
 
