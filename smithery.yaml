@@ -6,10 +6,15 @@ startCommand:
   type: http
   url: https://mcp.stayingapi.com/mcp
   description: >-
-    Accommodation search, availability, pricing, cross-OTA price comparison and
-    reviews across Airbnb, Booking.com, Vrbo and Google Hotels. Seven read-only
-    tools. Authenticate via OAuth 2.1 + PKCE (Dynamic Client Registration) or a
-    bearer API key.
+    Hotel & Vacation Rental MCP: search stays, day-by-day availability, listing
+    detail, live price quotes, cross-OTA price comparison with computed min and
+    median (through Google Hotels), and normalized reviews from Booking.com,
+    Airbnb, Vrbo and Expedia. Seven read-only tools, one unified schema. Sign in with
+    OAuth 2.1 + PKCE (Dynamic Client Registration); API keys are not used. Free tier,
+    300 credits, no card. StayingAPI is an independent service and is not
+    affiliated with, endorsed by, or sponsored by Airbnb, Booking.com, Vrbo, Expedia,
+    or Google Hotels; these are trademarks of their respective owners, used
+    descriptively to indicate the data sources that can be queried.
 
 metadata:
   homepage: https://stayingapi.com
