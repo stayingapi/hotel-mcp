@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "name": "com.stayingapi/hotel-and-accommodation-mcp",
   "title": "StayingAPI — Hotel & Accommodation MCP for AI Agents",
-  "description": "Search, availability, pricing, cross-OTA price comparison and reviews across Airbnb, Booking.com, Vrbo and Google Hotels — one hosted MCP server, OAuth 2.1 + PKCE, no key pasted into the agent.",
+  "description": "Hotel and rental search, prices and availability: Booking.com, Airbnb, Vrbo, Google Hotels, Expedia",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/stayingapi/hotel-mcp",
